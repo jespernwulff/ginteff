@@ -26,6 +26,19 @@
 #' small `h`, and (b) pass through arbitrary `vcov =` specifications
 #' (`"HC3"`, `~cluster`, sandwich matrices) to the final SE.
 #'
+#' @section Citation:
+#' If you use \pkg{ginteff}, please cite the first reference below
+#' (see also `citation("ginteff")`).
+#'
+#' @references
+#' Wulff, J. N. (2026). From Improvised to Standardized: Testing
+#' Interaction Effects in Logit, Probit, and Other Nonlinear Models.
+#' SSRN preprint. \doi{10.2139/ssrn.7231338}
+#'
+#' Radean, M. (2023). ginteff: A Generalized Command for Computing
+#' Interaction Effects. *The Stata Journal*, 23(2), 301--335.
+#' \doi{10.1177/1536867X231175253}
+#'
 #' @docType package
 #' @name ginteff-package
 #' @aliases ginteff-package

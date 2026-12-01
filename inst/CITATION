@@ -1,0 +1,25 @@
+bibentry(
+  bibtype = "Misc",
+  key     = "wulff2026",
+  header  = "To cite ginteff in publications, please use:",
+  title   = "From Improvised to Standardized: Testing Interaction Effects in Logit, Probit, and Other Nonlinear Models",
+  author  = person(c("Jesper", "N."), "Wulff"),
+  year    = "2026",
+  howpublished = "SSRN preprint",
+  doi     = "10.2139/ssrn.7231338",
+  url     = "https://ssrn.com/abstract=7231338"
+)
+
+bibentry(
+  bibtype = "Article",
+  key     = "radean2023",
+  header  = "Please also cite the original Stata command that ginteff ports:",
+  title   = "ginteff: A Generalized Command for Computing Interaction Effects",
+  author  = person("Marius", "Radean"),
+  journal = "The Stata Journal",
+  year    = "2023",
+  volume  = "23",
+  number  = "2",
+  pages   = "301--335",
+  doi     = "10.1177/1536867X231175253"
+)

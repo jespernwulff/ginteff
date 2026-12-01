@@ -9,3 +9,4 @@
 ^\.gitignore$
 ^\.git$
 ^cran-comments\.md$
+^CITATION\.cff$

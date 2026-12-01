@@ -113,11 +113,32 @@ package -- they live under `verification/` in the source repo.
 
 ## Citation
 
-If you use this package, please cite the original Stata article:
+If you use this package, please cite:
 
-> Radean, M. (2023). ginteff: A Stata command to compute interaction
-> effects from generalized linear models.
-> *Stata Journal*, 23(2). <https://doi.org/10.1177/1536867X231175253>
+> Wulff, J. N. (2026). From Improvised to Standardized: Testing
+> Interaction Effects in Logit, Probit, and Other Nonlinear Models.
+> SSRN preprint. <https://ssrn.com/abstract=7231338> or
+> <https://doi.org/10.2139/ssrn.7231338>
+
+```bibtex
+@misc{wulff2026,
+  author       = {Wulff, Jesper N.},
+  title        = {From Improvised to Standardized: Testing Interaction
+                  Effects in Logit, Probit, and Other Nonlinear Models},
+  year         = {2026},
+  howpublished = {SSRN preprint},
+  doi          = {10.2139/ssrn.7231338},
+  url          = {https://ssrn.com/abstract=7231338}
+}
+```
+
+Please also cite the original Stata command that the package ports:
+
+> Radean, M. (2023). ginteff: A Generalized Command for Computing
+> Interaction Effects. *The Stata Journal*, 23(2), 301--335.
+> <https://doi.org/10.1177/1536867X231175253>
+
+Both references are printed by `citation("ginteff")`.
 
 ## License
 

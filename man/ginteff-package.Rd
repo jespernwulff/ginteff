@@ -34,10 +34,26 @@ small \code{h}, and (b) pass through arbitrary \verb{vcov =} specifications
 (\code{"HC3"}, \code{~cluster}, sandwich matrices) to the final SE.
 }
 
+\section{Citation}{
+
+If you use \pkg{ginteff}, please cite the first reference below
+(see also \code{citation("ginteff")}).
+}
+
+\references{
+Wulff, J. N. (2026). From Improvised to Standardized: Testing
+Interaction Effects in Logit, Probit, and Other Nonlinear Models.
+SSRN preprint. \doi{10.2139/ssrn.7231338}
+
+Radean, M. (2023). ginteff: A Generalized Command for Computing
+Interaction Effects. \emph{The Stata Journal}, 23(2), 301--335.
+\doi{10.1177/1536867X231175253}
+}
 \seealso{
 Useful links:
 \itemize{
   \item \url{https://github.com/jespernwulff/ginteff}
+  \item \doi{10.2139/ssrn.7231338}
   \item \doi{10.1177/1536867X231175253}
   \item Report bugs at \url{https://github.com/jespernwulff/ginteff/issues}
 }

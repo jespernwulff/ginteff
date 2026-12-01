@@ -1,3 +1,13 @@
+# ginteff 0.2.2
+
+* The recommended citation is now Wulff (2026), "From Improvised to
+  Standardized: Testing Interaction Effects in Logit, Probit, and Other
+  Nonlinear Models" (SSRN preprint, <https://doi.org/10.2139/ssrn.7231338>).
+  Added `inst/CITATION` (so `citation("ginteff")` returns it, together
+  with Radean 2023 for the original Stata command), a `CITATION.cff`
+  for GitHub's "Cite this repository" button, and a references section
+  in `?ginteff-package`. No changes to computations.
+
 # ginteff 0.2.1
 
 ## marginaleffects 1.0.0 compatibility

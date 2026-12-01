@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use ginteff, please cite the preprint below."
+type: software
+title: "ginteff: Two- and Three-Way Interaction Effects (R Port of Stata's ginteff)"
+authors:
+  - family-names: Wulff
+    given-names: Jesper N.
+  - family-names: Radean
+    given-names: Marius
+repository-code: "https://github.com/jespernwulff/ginteff"
+license: MIT
+preferred-citation:
+  type: article
+  title: "From Improvised to Standardized: Testing Interaction Effects in Logit, Probit, and Other Nonlinear Models"
+  authors:
+    - family-names: Wulff
+      given-names: Jesper N.
+  year: 2026
+  month: 8
+  journal: "SSRN Electronic Journal"
+  doi: 10.2139/ssrn.7231338
+  url: "https://ssrn.com/abstract=7231338"
+references:
+  - type: article
+    title: "ginteff: A Generalized Command for Computing Interaction Effects"
+    authors:
+      - family-names: Radean
+        given-names: Marius
+    journal: "The Stata Journal"
+    year: 2023
+    volume: 23
+    issue: 2
+    start: 301
+    end: 335
+    doi: 10.1177/1536867X231175253
